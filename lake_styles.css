@@ -1,0 +1,123 @@
+﻿@charset "utf-8";
+/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   Great Lakescape Lodge Style Sheet
+   Author: zhaojinqi
+   Date:   2025/9/27
+   
+   Filename: lake_styles.css
+
+*/
+
+html{
+    background: #FFE8C5;
+}
+
+/* Header section */
+
+header {  /* Use semi-transparent color */
+    background-color: rgba(255, 223, 100, 0.6);
+}
+body header nav ul li a { /* Use nested elements to change top and bottom padding */
+    padding-top:5px;
+    padding-bottom: 7px;
+    font-weight: bold;
+}
+body header nav ul li a:hover { /* Pseudo-class */
+    text-decoration: none;
+}
+
+
+/* leftcol section */
+
+@font-face {  /* Import font file */
+    font-family: "Champagne";
+    src: url("cac_champagne.ttf");
+    src: url("cac_champagne.woff");
+}
+body>section#leftcol>h1{  /* Apply font and adjust size and spacing */
+    font-family: Champagne;
+    font-size: 55px;
+    padding-left: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+body>section#leftcol{  /* Adjust main section background color */
+    background: darkseagreen;
+    margin-right: 0;
+    color: #44352E;
+}
+body>section#leftcol>p{  /* Adjust spacing between main text and border */
+    padding-left: 20px;
+    padding-right: 20px;
+}
+aside { /* Adjust spacing */
+    padding-left: 10px;
+    padding-right: 10px;
+}
+aside:first-of-type{
+    background-color: yellowgreen;
+}
+aside:last-of-type{
+    background-color: yellow;
+}
+aside>h1{
+    text-align: center;
+    font-size: 20px;
+}
+aside>h2{font-size: 17px;}
+aside>p{
+    padding-left: 10px;
+
+}
+aside>ul{/* Styles that modify the appearance of list markers */
+    list-style-type:circle;
+}
+
+/* rightcol section */
+
+@font-face { /* Import font file */
+    font-family: "DobkinPlain";
+    src: url("DobkinPlain.ttf");
+    src: url("DobkinPlain.woff");
+}
+body>section#rightcol>nav>h2{ /* Apply font file */
+    font-family: DobkinPlain;
+    font-size: 40px;
+    padding-left: 15px;
+}
+body>section#rightcol{
+    background: lightskyblue;
+    width: 30%;
+    margin-right: 0;
+}
+body>section#rightcol>nav{
+    padding-right: 20px;
+    padding-left: 20px;
+}
+section#rightcol>nav>ul{ /* Change list markers */
+    list-style-type:none;
+}
+blockquote{
+    color: purple;
+    font-weight: bold;
+}
+blockquote::before{
+    content: "“";
+    font-size: 25px;
+}
+blockquote::after{
+    content: "”";
+    font-size: 25px;
+}
+
+/* footer section */
+
+body>footer{
+    background: #FF69B4;
+    text-align: center;
+}
+
